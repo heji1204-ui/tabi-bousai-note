@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="日本の賃金の長期推移と企業収益の対比を表すイラスト">
+  <defs>
+    <linearGradient id="jw-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15243F"/>
+      <stop offset="1" stop-color="#1B3A4C"/>
+    </linearGradient>
+    <linearGradient id="jw-glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB35C" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#FFB35C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="jw-bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#E07A22" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFC46B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="360" fill="url(#jw-bg)"/>
+  <circle cx="668" cy="84" r="96" fill="#E07A22" opacity=".12"/>
+  <circle cx="668" cy="84" r="56" fill="#E07A22" opacity=".2"/>
+
+  <!-- grid -->
+  <g stroke="#3E6A8A" stroke-width="1.5" opacity=".45">
+    <path d="M0 60 H800 M0 130 H800 M0 200 H800 M0 270 H800"/>
+    <path d="M80 0 V360 M240 0 V360 M400 0 V360 M560 0 V360 M720 0 V360"/>
+  </g>
+
+  <!-- baseline 1996 peak reference -->
+  <path d="M40 108 H520" stroke="#9FD8FF" stroke-width="2" stroke-dasharray="8 8" opacity=".55"/>
+
+  <!-- wage line: peak at 1996 (left) then slow decline over ~30 years -->
+  <path d="M40 112 C120 96 170 84 220 86 C280 88 320 104 370 126 C420 148 470 168 520 182 C570 196 620 204 676 210"
+        fill="none" stroke="#9FD8FF" stroke-width="6" stroke-linecap="round" opacity=".95"/>
+  <circle cx="220" cy="86" r="9" fill="#9FD8FF"/>
+  <circle cx="220" cy="86" r="18" fill="#9FD8FF" opacity=".22"/>
+  <circle cx="676" cy="210" r="9" fill="#FF8A5C"/>
+  <circle cx="676" cy="210" r="19" fill="#FF8A5C" opacity=".25"/>
+
+  <!-- 30-year span bracket -->
+  <path d="M220 250 H676" stroke="#7FA6C7" stroke-width="2" opacity=".7"/>
+  <path d="M220 242 V258 M676 242 V258" stroke="#7FA6C7" stroke-width="2" opacity=".7"/>
+
+  <!-- declining arrow (wage) -->
+  <path d="M560 148 L648 190" stroke="#FF8A5C" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+  <path d="M648 190 L622 184 M648 190 L636 166" stroke="#FF8A5C" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+
+  <!-- corporate profit bars rising (right) -->
+  <g>
+    <rect x="582" y="252" width="30" height="46" rx="5" fill="url(#jw-bar)" opacity=".55"/>
+    <rect x="622" y="224" width="30" height="74" rx="5" fill="url(#jw-bar)" opacity=".72"/>
+    <rect x="662" y="186" width="30" height="112" rx="5" fill="url(#jw-bar)" opacity=".88"/>
+    <rect x="702" y="140" width="30" height="158" rx="5" fill="url(#jw-bar)"/>
+    <path d="M588 236 L638 208 L678 170 L718 124" fill="none" stroke="#FFC46B" stroke-width="5" stroke-linecap="round"/>
+    <path d="M718 124 L694 124 M718 124 L714 148" stroke="#FFC46B" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- yen coin -->
+  <g transform="translate(88,196)">
+    <circle cx="44" cy="44" r="42" fill="#FFD37A"/>
+    <circle cx="44" cy="44" r="42" fill="none" stroke="#8A5A12" stroke-width="4"/>
+    <path d="M28 26 L44 46 L60 26 M44 46 V68 M30 48 H58 M30 58 H58" fill="none" stroke="#6B430C" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- bottom glow bar -->
+  <rect x="0" y="318" width="800" height="42" fill="url(#jw-glow)" opacity=".45"/>
+  <rect x="0" y="332" width="800" height="28" fill="#101F2E"/>
+  <g fill="#FFC46B">
+    <circle cx="52" cy="346" r="5"/><circle cx="100" cy="346" r="5" opacity=".7"/><circle cx="148" cy="346" r="5" opacity=".45"/>
+    <circle cx="640" cy="346" r="5" opacity=".45"/><circle cx="688" cy="346" r="5" opacity=".7"/><circle cx="736" cy="346" r="5"/>
+  </g>
+</svg>

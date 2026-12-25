@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="多言語コミュニケーションのイラスト">
+  <defs>
+    <linearGradient id="co-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B2A4A"/>
+      <stop offset="1" stop-color="#25516B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="360" fill="url(#co-bg)"/>
+  <circle cx="120" cy="300" r="180" fill="#2C7A6B" opacity=".18"/>
+  <circle cx="700" cy="70" r="150" fill="#E07A22" opacity=".14"/>
+  <!-- globe -->
+  <g transform="translate(400,180)">
+    <circle cx="0" cy="0" r="104" fill="none" stroke="#ffffff" stroke-width="5" opacity=".9"/>
+    <ellipse cx="0" cy="0" rx="46" ry="104" fill="none" stroke="#ffffff" stroke-width="4" opacity=".65"/>
+    <ellipse cx="0" cy="0" rx="104" ry="40" fill="none" stroke="#ffffff" stroke-width="4" opacity=".65"/>
+    <path d="M-104 0 H104" stroke="#ffffff" stroke-width="4" opacity=".65"/>
+    <path d="M-90 -52 H90 M-90 52 H90" stroke="#ffffff" stroke-width="4" opacity=".55"/>
+  </g>
+  <!-- speech bubbles -->
+  <g>
+    <g transform="translate(78,62)">
+      <rect x="0" y="0" width="170" height="96" rx="22" fill="#ffffff"/>
+      <path d="M38 92 L52 124 L74 92 Z" fill="#ffffff"/>
+      <circle cx="56" cy="48" r="8" fill="#1B2A4A"/><circle cx="86" cy="48" r="8" fill="#1B2A4A"/><circle cx="116" cy="48" r="8" fill="#E07A22"/>
+    </g>
+    <g transform="translate(548,206)">
+      <rect x="0" y="0" width="170" height="96" rx="22" fill="#E07A22"/>
+      <path d="M118 92 L104 124 L82 92 Z" fill="#E07A22"/>
+      <circle cx="58" cy="48" r="8" fill="#1B2A4A"/><circle cx="86" cy="48" r="8" fill="#1B2A4A"/><circle cx="114" cy="48" r="8" fill="#1B2A4A"/>
+    </g>
+    <g transform="translate(80,206)">
+      <rect x="0" y="0" width="140" height="76" rx="20" fill="#2C7A6B"/>
+      <path d="M28 72 L42 102 L60 72 Z" fill="#2C7A6B"/>
+      <path d="M34 38 H106 M34 56 H82" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(590,48)">
+      <rect x="0" y="0" width="140" height="76" rx="20" fill="#ffffff" opacity=".92"/>
+      <path d="M112 72 L98 102 L80 72 Z" fill="#ffffff" opacity=".92"/>
+      <path d="M34 38 H106 M34 56 H82" stroke="#1B2A4A" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

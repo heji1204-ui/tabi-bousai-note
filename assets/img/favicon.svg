@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="旅と防災ノート">
+  <rect width="64" height="64" rx="14" fill="#1B2A4A"/>
+  <circle cx="51" cy="13" r="12" fill="#E07A22" opacity=".28"/>
+  <path d="M13 35 L32 18 L51 35" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 33 V49 H46 V33" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M10 42 H21 L26.5 35 L32.5 50 L37.5 43 H54" fill="none" stroke="#E07A22" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

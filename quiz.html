@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>確認クイズ（全10問）｜旅と防災ノート</title>
+<meta name="description" content="観光危機管理・地震・大雪・ホテル避難・多言語対応・日本社会から全10問。選ぶとすぐに正誤と解説が表示され、最後にスコアと復習リストが出ます。">
+<meta name="theme-color" content="#1B2A4A">
+<meta name="robots" content="index, follow">
+<meta property="og:site_name" content="旅と防災ノート｜観光危機管理・安全ガイド">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="website">
+<meta property="og:title" content="確認クイズ（全10問）｜旅と防災ノート">
+<meta property="og:description" content="観光危機管理・地震・大雪・ホテル避難・多言語対応・日本社会から全10問。選ぶとすぐに正誤と解説が表示され、最後にスコアと復習リストが出ます。">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://heji1204-ui.github.io/tabi-bousai-note/quiz.html">
+<meta property="og:url" content="https://heji1204-ui.github.io/tabi-bousai-note/quiz.html">
+<meta property="og:image" content="https://heji1204-ui.github.io/tabi-bousai-note/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://heji1204-ui.github.io/tabi-bousai-note/assets/img/og-image.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<!-- ===== Google AdSense: 審査通過後に下記タグのコメントを外して <head> に設置 =====
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+=============================================================================== -->
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="" width="40" height="40">
+      <span class="brand-text">
+        <span class="brand-name">旅と防災ノート</span>
+        <span class="brand-sub">観光危機管理・安全ガイド</span>
+      </span>
+    </a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      メニュー
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+      <a href="index.html#articles">記事一覧</a>
+      <a href="study.html">学ぶ（コース）</a>
+      <a href="quiz.html" aria-current="page">クイズ</a>
+      <a href="glossary.html">用語集</a>
+      <a href="articles/portable-disaster-kit.html">防災グッズ</a>
+      <a href="about.html">サイトについて</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Quiz</span>
+      <h1>確認クイズ（全10問）</h1>
+      <p>地震・大雪・ホテル避難・多言語対応・日本社会の5つの分野から、全10問を出題します。選択肢を選ぶと、すぐに正解・解説が表示されます。最後に総合スコアと復習リストを確認しましょう。</p>
+    </div>
+  </section>
+
+  <div class="container container--narrow quiz-wrap">
+    <div class="quiz-topbar">
+      <div>
+        <div class="quiz-progress-text" id="quiz-progress-text">回答済み <span>0</span> / 10 問</div>
+        <div class="filter-status" id="quiz-best" style="margin:2px 0 0">ベストスコア：まだありません</div>
+      </div>
+      <button type="button" class="btn btn--ghost btn--sm" id="quiz-retry">最初からやり直す</button>
+    </div>
+
+    <div class="quiz-list" id="quiz-list">
+      <noscript><div class="no-results"><strong>クイズを表示するには JavaScript を有効にしてください。</strong></div></noscript>
+    </div>
+
+    <section class="quiz-result" id="quiz-result" aria-live="polite"></section>
+
+    <div class="quiz-cta-row">
+      <a class="btn btn--outline btn--sm" href="study.html">4ステップガイドに戻る</a>
+      <a class="btn btn--outline btn--sm" href="glossary.html">用語集で確認する</a>
+      <a class="btn btn--outline btn--sm" href="index.html#articles">記事一覧へ</a>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/img/logo.svg" alt="" width="36" height="36">旅と防災ノート</div>
+        <p class="footer-about">もしもの時に、旅先で迷わないための実践ガイド。地震・大雪・宿泊施設の防災・多言語対応・日本社会と観光を、公的情報をもとにわかりやすく解説するガイドマガジンです。</p>
+        <p class="footer-operator">運営：Heji｜旅と防災ノート編集部</p>
+      </div>
+      <div>
+        <div class="footer-heading">学ぶ</div>
+        <ul class="footer-list">
+          <li><a href="index.html#articles">記事一覧</a></li>
+          <li><a href="study.html">4ステップガイド</a></li>
+          <li><a href="quiz.html">確認クイズ（10問）</a></li>
+          <li><a href="glossary.html">用語集（20語）</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">サイト</div>
+        <ul class="footer-list">
+          <li><a href="about.html">サイトについて</a></li>
+          <li><a href="privacy.html">プライバシーポリシー・免責事項</a></li>
+          <li><a href="articles/portable-disaster-kit.html">旅行用防災グッズ（PR）</a></li>
+          <li><a href="index.html#official">公式情報源</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">主な公式リンク</div>
+        <ul class="footer-list">
+          <li><a href="https://www.data.jma.go.jp/multi/index.html?lang=jp" target="_blank" rel="noopener">気象庁 多言語防災情報</a></li>
+          <li><a href="https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/jizoku_kankochi/anzenkakuho/inbound/tool.html" target="_blank" rel="noopener">観光庁「訪日外国人旅行者用災害時に役立つツール」</a></li>
+          <li><a href="https://www.jnto.go.jp/safety-tips/eng/app.html" target="_blank" rel="noopener">JNTO Safety tips</a></li>
+          <li><a href="https://www.bousai.metro.tokyo.lg.jp/" target="_blank" rel="noopener">東京都防災ホームページ</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-note">当サイトはAmazonアソシエイト・プログラムの参加者です。Amazonのアソシエイトとして、Heji｜旅と防災ノート編集部は適格販売により収入を得ています。記事内の商品リンクには広告（PR）が含まれます。また、当サイトは現在Google AdSenseによる広告配信を準備しています。詳細は<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+    <p class="footer-note">※ 本サイトの情報は公的機関の公開資料をもとに作成していますが、災害時は必ず気象庁・自治体など公式の最新情報を確認してください。</p>
+    <p class="footer-copy">© 2026 旅と防災ノート編集部（Heji）</p>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/quiz.js"></script>
+</body>
+</html>

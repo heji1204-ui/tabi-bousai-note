@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heji1204-ui.github.io/tabi-bousai-note/sitemap.xml

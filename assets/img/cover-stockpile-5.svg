@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="備蓄の5つのポイント（水・熱源・おかず・ローリングストック・家族それぞれの食事）を表すイラスト">
+  <defs>
+    <linearGradient id="sp5-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#122944"/>
+      <stop offset="1" stop-color="#17424C"/>
+    </linearGradient>
+    <linearGradient id="sp5-glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7FD8C8" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#7FD8C8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sp5-shelf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3D6B85" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#14283C" stop-opacity=".9"/>
+    </linearGradient>
+    <linearGradient id="sp5-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CFEFFF"/>
+      <stop offset="1" stop-color="#6FB9F2"/>
+    </linearGradient>
+    <linearGradient id="sp5-gas" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#E7A93B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="360" fill="url(#sp5-bg)"/>
+
+  <!-- soft light -->
+  <circle cx="96" cy="52" r="110" fill="#7FD8C8" opacity=".08"/>
+  <circle cx="700" cy="300" r="130" fill="#7FB6E8" opacity=".08"/>
+
+  <!-- dotted grid -->
+  <g fill="#4B7A96" opacity=".35">
+    <circle cx="40" cy="40" r="1.8"/><circle cx="120" cy="40" r="1.8"/><circle cx="200" cy="40" r="1.8"/><circle cx="280" cy="40" r="1.8"/><circle cx="360" cy="40" r="1.8"/><circle cx="440" cy="40" r="1.8"/><circle cx="520" cy="40" r="1.8"/><circle cx="600" cy="40" r="1.8"/><circle cx="680" cy="40" r="1.8"/><circle cx="760" cy="40" r="1.8"/>
+    <circle cx="40" cy="320" r="1.8"/><circle cx="120" cy="320" r="1.8"/><circle cx="200" cy="320" r="1.8"/><circle cx="280" cy="320" r="1.8"/><circle cx="360" cy="320" r="1.8"/><circle cx="440" cy="320" r="1.8"/><circle cx="520" cy="320" r="1.8"/><circle cx="600" cy="320" r="1.8"/><circle cx="680" cy="320" r="1.8"/><circle cx="760" cy="320" r="1.8"/>
+  </g>
+
+  <!-- shelf -->
+  <rect x="30" y="262" width="740" height="26" rx="8" fill="url(#sp5-shelf)"/>
+  <rect x="30" y="262" width="740" height="4" rx="2" fill="#7FB6D8" opacity=".55"/>
+
+  <!-- item 1: water bottles -->
+  <g transform="translate(66,116)">
+    <rect x="6" y="52" width="34" height="94" rx="9" fill="url(#sp5-water)" stroke="#BFE6FF" stroke-width="3"/>
+    <rect x="14" y="32" width="18" height="24" fill="#8FC9F5" stroke="#BFE6FF" stroke-width="2"/>
+    <rect x="11" y="22" width="24" height="12" rx="4" fill="#4E9BE0"/>
+    <rect x="8" y="86" width="30" height="22" fill="#F4FAFF" opacity=".92"/>
+    <rect x="54" y="60" width="34" height="86" rx="9" fill="url(#sp5-water)" stroke="#BFE6FF" stroke-width="3" opacity=".8"/>
+    <rect x="62" y="42" width="18" height="22" fill="#8FC9F5" stroke="#BFE6FF" stroke-width="2" opacity=".8"/>
+    <rect x="59" y="32" width="24" height="12" rx="4" fill="#4E9BE0" opacity=".85"/>
+    <circle cx="24" cy="2" r="21" fill="#1F6FB2" stroke="#CFEFFF" stroke-width="3"/>
+    <text x="24" y="10" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF">1</text>
+  </g>
+
+  <!-- item 2: cassette gas canister -->
+  <g transform="translate(212,116)">
+    <rect x="30" y="56" width="42" height="90" rx="12" fill="url(#sp5-gas)" stroke="#FFE9AE" stroke-width="3"/>
+    <rect x="42" y="34" width="18" height="24" fill="#E7A93B"/>
+    <rect x="36" y="20" width="30" height="14" rx="5" fill="#C88A1E"/>
+    <rect x="30" y="88" width="42" height="6" fill="#B87C16" opacity=".6"/>
+    <rect x="84" y="70" width="34" height="76" rx="10" fill="url(#sp5-gas)" stroke="#FFE9AE" stroke-width="3" opacity=".72"/>
+    <rect x="93" y="52" width="16" height="20" fill="#E7A93B" opacity=".8"/>
+    <circle cx="24" cy="2" r="21" fill="#B7791A" stroke="#FFE9AE" stroke-width="3"/>
+    <text x="24" y="10" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF">2</text>
+  </g>
+
+  <!-- item 3: canned food + dried radish bag -->
+  <g transform="translate(356,116)">
+    <rect x="8" y="98" width="44" height="32" rx="6" fill="#7FB6E8" stroke="#D8EEFF" stroke-width="3"/>
+    <ellipse cx="30" cy="98" rx="22" ry="9" fill="#EAF5FF" stroke="#D8EEFF" stroke-width="2"/>
+    <path d="M10 114 H50" stroke="#D8EEFF" stroke-width="2" opacity=".7"/>
+    <rect x="58" y="86" width="48" height="44" rx="9" fill="#7FD8A8" stroke="#D8F5E4" stroke-width="3"/>
+    <path d="M66 86 Q82 70 98 86" fill="none" stroke="#D8F5E4" stroke-width="3"/>
+    <path d="M68 104 H96 M68 114 H96" stroke="#1E6B4A" stroke-width="3" opacity=".5"/>
+    <circle cx="24" cy="2" r="21" fill="#1E8A62" stroke="#D8F5E4" stroke-width="3"/>
+    <text x="24" y="10" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF">3</text>
+  </g>
+
+  <!-- item 4: 7 bags -->
+  <g transform="translate(500,116)">
+    <g>
+      <rect x="4" y="90" width="40" height="48" rx="8" fill="#9FD8FF" stroke="#E2F3FF" stroke-width="3" opacity=".92"/>
+      <rect x="44" y="90" width="40" height="48" rx="8" fill="#9FD8FF" stroke="#E2F3FF" stroke-width="3" opacity=".92"/>
+      <rect x="24" y="80" width="40" height="10" rx="5" fill="#5AA6DD"/>
+      <rect x="64" y="80" width="40" height="10" rx="5" fill="#5AA6DD"/>
+      <text x="24" y="121" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#12456B">M</text>
+      <text x="64" y="121" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#12456B">T</text>
+    </g>
+    <circle cx="24" cy="2" r="21" fill="#2A6FA8" stroke="#E2F3FF" stroke-width="3"/>
+    <text x="24" y="10" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF">4</text>
+  </g>
+
+  <!-- item 5: family -->
+  <g transform="translate(644,116)">
+    <circle cx="18" cy="112" r="13" fill="#FFD9B0"/>
+    <path d="M-2 146 Q18 120 38 146 Z" fill="#FFB37A"/>
+    <circle cx="54" cy="104" r="15" fill="#FFE3C4"/>
+    <path d="M30 146 Q54 112 78 146 Z" fill="#FFC48E"/>
+    <circle cx="88" cy="116" r="11" fill="#FFD9B0"/>
+    <path d="M72 146 Q88 124 104 146 Z" fill="#FFB37A"/>
+    <circle cx="24" cy="2" r="21" fill="#B8554A" stroke="#FFE0D8" stroke-width="3"/>
+    <text x="24" y="10" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF">5</text>
+  </g>
+
+  <!-- bottom glow band -->
+  <rect x="0" y="306" width="800" height="54" fill="url(#sp5-glow)" opacity=".5"/>
+  <rect x="0" y="330" width="800" height="30" fill="#0F2233"/>
+  <g fill="#7FD8C8">
+    <circle cx="52" cy="345" r="5"/><circle cx="100" cy="345" r="5" opacity=".7"/><circle cx="148" cy="345" r="5" opacity=".45"/>
+    <circle cx="640" cy="345" r="5" opacity=".45"/><circle cx="688" cy="345" r="5" opacity=".7"/><circle cx="736" cy="345" r="5"/>
+  </g>
+</svg>

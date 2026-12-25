@@ -1,0 +1,86 @@
+# 旅と防災ノート｜観光危機管理・安全ガイド（静的サイト・公開済み）
+
+- **公開URL（本番）**：https://heji1204-ui.github.io/tabi-bousai-note/ （GitHub Pages 公開：リポジトリ `heji1204-ui/tabi-bousai-note`・`main` ブランチ・ルート。2026-12-25 Netlify から移行）
+- 運営表記：`Heji｜旅と防災ノート編集部`（公開画面には生年月日・本名・連絡先などの個人情報は含めていません）
+- 構成：HTML / CSS / JS のみの静的サイト（ビルド不要）
+- 言語：日本語（UI・本文）、用語集は 日本語（読み仮名）・英語・韓国語
+
+## ページ構成
+
+| ファイル | 内容 |
+| --- | --- |
+| `index.html` | ヒーロー、緊急連絡先の早見表（110 / 119 / Japan Visitor Hotline / Safety tips / 171）、カテゴリフィルター＋検索付き記事カード6本、学習コース進捗、クイックチェックリスト3本、HejiTV動画7本、公式情報源 |
+| `study.html` | 学習コース（STEP 1〜4・全12章）。チェックで進捗を `localStorage` に保存（キー: `tabibousai_study_v1`） |
+| `quiz.html` | 確認クイズ 全10問（地震・大雪・ホテル避難・多言語対応・日本社会）。即時正誤＋解説、総合スコア、復習リスト、再挑戦（ベストスコア: `tabibousai_quiz_best_v1`） |
+| `glossary.html` | 用語集 全20語（日本語・読み仮名・英語・韓国語）。検索＋カテゴリ絞り込み、`?cat=quake` 等のディープリンク対応 |
+| `about.html` | サイトについて（目的・使い方・編集方針・運営表記） |
+| `privacy.html` | プライバシーポリシー・免責事項・Amazonアソシエイト表記・広告配信について |
+| `articles/earthquake-5-actions.html` | 旅行先で地震が起きたら最初に取るべき5つの行動（HejiTV 英・中・韓 動画埋め込み） |
+| `articles/tokyo-snow-guide.html` | 東京で大雪・路面凍結の予報が出たら？（HejiTV 日・英・中・韓 動画埋め込み） |
+| `articles/hotel-check-in-safety.html` | ホテル・旅館 到着時の3分チェックリスト（保存・印刷対応、`tabibousai_checklist_hotel_v1`） |
+| `articles/tourism-crisis-communication.html` | 観光施設・宿泊業向け 多言語対応の基本（観光危機管理の4R、原則、公的ツール） |
+| `articles/overtourism-and-community.html` | インバウンド急増とオーバーツーリズム（日本社会・地域） |
+| `articles/portable-disaster-kit.html` | 旅行用コンパクト防災グッズ5選＋あわせて備えたい防災・防寒アイテム6選（PR）（Amazonアソシエイト `hejiuranai-22`・PR表記・`tabibousai_checklist_kit_v1`） |
+| `articles/government-stockpile-5-tips.html` | 非常食、買っただけで安心していませんか？政府ガイドに見る備蓄の5つの落とし穴と、わが家のチェックリスト（防災グッズ・備え、HejiTV 日本語動画埋め込み） |
+| `sitemap.xml` / `robots.txt` | 検索エンジン向け（URLは仮ドメイン。下記参照） |
+| `assets/` | `css/style.css`、`js/main.js`（フィルター・検索・チェックリスト・印刷・ナビ）、`js/study.js`、`js/quiz.js`、`js/glossary.js`、カバーSVG 6点・ロゴ |
+
+## 公開設定（GitHub Pages）・残りの差し替え箇所
+
+1. **ドメイン**：`https://heji1204-ui.github.io/tabi-bousai-note` で確定（サブパス配信・全リンクは相対パス）。`sitemap.xml`・`robots.txt` の全URLが本番URLと一致しています。
+2. **canonical / og:url / og:image**：全12ページの `<head>` に本番絶対URLの canonical・og:url・og:image（`assets/img/og-image.jpg` 1200×630）・twitter:image、`twitter:card=summary_large_image` を設定済みです。
+3. **Google AdSense**：各ページ `<head>` のコメントに広告スクリプトの設置位置、本文中に非表示の `.ad-slot`（`index.html` と各記事）があります。審査通過後に `<ins class="adsbygoogle">` を入れ、親要素に `is-ready` クラスを付けると表示されます（空のグレー枠は出ません）。
+4. **Amazonアソシエイト**：`portable-disaster-kit.html` の5商品リンクは `https://www.amazon.co.jp/s?k=...&tag=hejiuranai-22`。PRバッジ・記事冒頭PR表記・フッター・プライバシーポリシーに所要の表記を入れています。
+
+## 公開後の更新（2026-12-25・政府ガイド備蓄5つの穴 記事の追加と再デプロイ）
+
+- 新規記事 `articles/government-stockpile-5-tips.html`「非常食、買っただけで安心していませんか？政府ガイドに見る備蓄の5つの落とし穴と、わが家のチェックリスト」を追加（カテゴリ：防災グッズ・備え、カバー画像 `assets/img/cover-stockpile-5.svg`）。
+- 内容：元動画（韓国・소비자 경고 2026-12-24、sGPXFsnbnHM）の5つのポイントを、農林水産省「災害時に備えた食品ストックガイド」・防災庁「事前防災徹底のための緊急要請」（令和8年11月2日）・首相官邸・政府広報オンライン・経済産業省・内閣府トイレガイドラインで数値クロスチェック。早見表、水（1人1日3L・4人3日=2L×18本・分散収納）、ここが落とし穴（食器洗い・湯せんは別枠→ラップ・キッチンバサミ）、熱源（ボンベ1人1週間約6本・4人24本・期限 ボンベ約7年/コンロ約10年）、おかず（缶詰2人1週間18缶・切り干し大根＋ツナ缶ノンオイル袋で20分）、ローリングストック（7袋・冷蔵庫から）、要配慮者（最低2週間分）、番外 携帯トイレ（1日5回・1人35回/週）、4人家族3日分チェックリスト、HejiTV 動画 iframe（La71eHBEESk）、`portable-disaster-kit.html#gear-picks`（PR）への内部リンク、振り返りポイント2問、出典15件。
+- `index.html`（新規カード・件数10件・HejiTV動画カード追加・動画セクション文言）、`about.html`（10記事）、`sitemap.xml`（新規URL追加・16 URL）を更新。
+- 検証：HTML 16ページ、内部リンク/画像・アンカー BROKEN 0、禁止語（学生・授業・講義・ディスカッション・ゼミ・教員・大学）0件、個人情報スキャンは既存のポリシー文言のみ。
+- デプロイ：`scratch/jp-tourism-deploy/site.zip` を Netlify の `tabi-bousai-note` に Publish new version（バックアップ: `site-before-stockpile5-article-2026-12-25.zip`）。`K-占い`（amazing-kleicha-8fe744）は未変更。ライブ確認スクリーンショット：`downloads/jp_tourism_stockpile5_live_2026-12-25.png`。
+
+## 公開後の更新（2026-12-25・賃金30年記事の追加と再デプロイ）
+- 新規記事 `articles/japan-wages-30years-reality.html`「「賃金が30年、伸びない」は本当？日本在住10年の経済学者の指摘を公的統計で読み解く」を追加（カテゴリ：日本社会・地域、カバー画像 `assets/img/cover-japan-wages.svg`）。
+- 内容：厚生労働省「毎月勤労統計調査」2025年確報（実質賃金 −1.3%・4年連続マイナス、1996年ピーク比 約−16%、名目+2.3%、CPI +3.7%）／国税庁「民間給与実態統計調査」令和6年分（平均給与478万円）／総務省「令和7年国勢調査」（5年で317万4千人減）／内閣府 国民経済計算（2025年度名目GDP 679兆4,595億円）／財務省「法人企業統計調査」令和7年度（経常利益124兆8,313億円・過去最高、内部留保654兆8,228億円、労働分配率63.0%・1973年度以来の低さ、付加価値+4.6%・人件費+2.6%・営業純益+9.4%）／令和7年春季賃上げ5.52%／2024年為替介入15兆3,233億円／教育訓練給付金。
+- 構成：元動画（韓国・지식인사이드 2026-12-18、イ・チャンミン氏・チェ・ジュンヨン博士）の要点整理＋公的統計のクロスチェック表＋反転（企業は過去最高益・でも労働分配率63.0%）＋日本社会・地域への視点＋今日から動かせる3つ（家計・学び直し・働き方）＋○×＋チップ＋チェックリスト＋注意＋HejiTV新作 iframe（`https://youtu.be/Us3BohgSWkA`）＋考えてみよう2問＋参考・出典11件。
+- `index.html`（新規カード・件数9件・HejiTV動画カード追加・動画セクション文言）、`about.html`（9記事）、`sitemap.xml`（新規URL追加・about lastmod更新）を更新。
+- 検証：HTML 15ページ、内部リンク/画像 484件・アンカー 168件 BROKEN 0。禁止語（学生・授業・講義・ディスカッション・ゼミ・教員・大学）0件。公開HTMLの個人情報スキャンは既存のポリシー文言のみ。
+- デプロイ：`scratch/jp-tourism-deploy/site.zip` を Netlify の `tabi-bousai-note` に Publish new version（バックアップ: `site-before-wages-article-2026-12-25.zip`）。`K-占い`（amazing-kleicha-8fe744）は未変更。ライブ確認スクリーンショット：`downloads/jp_tourism_jp_wages_live_2026-12-25.png`。
+
+## 公開後の更新（2026-12-25・防災・防寒アイテム6選（PR）の追加と再デプロイ）
+
+- `articles/portable-disaster-kit.html` の `<h2 id="digital">` の直前に、Amazon.co.jp で確認した人気の防災・防寒アイテム6選（①携帯トイレ ②長期保存水 ③モバイルバッテリー ④アルミブランケット ⑤携帯ラジオ ⑥使い捨てカイロ）のセクション `#gear-picks` を追加。各カードに PR バッジ、セクション冒頭に `.pr-block` のPR表記、6商品すべて `https://www.amazon.co.jp/dp/...?tag=hejiuranai-22` の商品ページリンク（`rel="sponsored nofollow noopener"`）。価格表記なし（「価格・在庫・配送条件はAmazonのページでご確認ください」の注記を付記）。目次に `#gear-picks` を追加し、記事の「更新」日を2026年12月25日に更新。
+- `sitemap.xml` の portable-disaster-kit の lastmod を2026-12-25に更新。
+- 検証：HTML 14ページ、内部リンク/画像・アンカー BROKEN 0、禁止語（学生・授業・講義・ディスカッション・ゼミ・教員・大学）0件、公開HTMLの個人情報スキャンは既存のポリシー文言のみ。
+- デプロイ：`scratch/jp-tourism-deploy/site.zip`（32ファイル）を Netlify の `tabi-bousai-note` に Publish new version（バックアップ: `site-before-gear-picks-2026-12-25.zip`）。`K-占い`（amazing-kleicha-8fe744）は未変更。ライブ確認スクリーンショット：`downloads/jp_tourism_amazon_gear_live_2026-12-25.png`。
+
+## 公開後の更新（2026-12-25・AI仕事記事の追加と再デプロイ）
+
+- 新規記事 `articles/ai-jobs-2027-preparation.html`「AIで仕事はどう変わる？元Google X幹部「2027年転換期」説と、今からできる4つの備え」を追加（カテゴリ：日本社会・地域、カバー画像 `assets/img/cover-ai-jobs.svg`）。モ・ガウダット氏（元Google X最高事業責任者）の個人の見解（2027年から12〜15年の移行期、※専門家の間でも意見が分かれる旨を明記）と、2026年の報告書の数字（Challenger 人員削減12万人超・SignalFire 新卒採用65%減・PwC AI求人+62%・米BEA/FRED 個人消費68%）、4つの備え、日本社会・地域への示唆、チェックリスト、考えてみよう2問を掲載。HejiTV新作（`https://youtu.be/2cteu-wLuak`）のiframeを埋め込み。
+- `index.html`（新規カード・件数8件・HejiTV動画カード追加）、`about.html`（8記事）、`sitemap.xml` を更新。
+- 検証：HTML 14ページ、内部リンク/画像 451件・アンカー 150件 BROKEN 0。禁止語（学生・授業・講義・ディスカッション・ゼミ・教員・大学）0件。公開HTMLの個人情報スキャンは既存のポリシー文言のみ。
+- デプロイ：`scratch/jp-tourism-deploy/site.zip`（32ファイル、199.8KB）を Netlify の `tabi-bousai-note` に Publish new version（バックアップ: `site-before-ai-jobs-article-2026-12-25.zip`）。`K-占い`（amazing-kleicha-8fe744）は未変更（HTTP 200 確認）。ライブ確認スクリーンショット：`downloads/jp_tourism_mogawdat_live_2026-12-25.png`、`downloads/jp_tourism_mogawdat_live_2026-12-25_video.png`。
+
+## 公開後の更新（2026-12-23・AIインフラ記事の追加と再デプロイ）
+
+- 新規記事 `articles/ai-infrastructure-disruption.html`「AIサイバー攻撃で水・電気・物流が止まる？「60日以内」の警告と旅先の備え」を追加（カテゴリ：宿泊・観光の危機管理、カバー画像 `assets/img/cover-infrastructure.svg`）。SBSニュース（2026-12-18）とFox Newsのブラッド・スミス氏インタビュー、Dario Amodei「We Must Pace the Frontier」をもとに、旅行者向けの5つの備え・停電/断水/通信障害時の行動・公的情報源を整理。HejiTV新作（`https://youtu.be/7UQiqv30Flk`）のiframeを埋め込み。
+- `index.html`（新規カード・件数7件・HejiTV動画カード追加）、`about.html`（7記事）、`sitemap.xml` を更新。
+- 検証：HTML 13ページ、内部リンク/画像 418件・アンカー 135件 BROKEN 0。公開HTMLの個人情報スキャンは既存のポリシー文言のみ。
+- デプロイ：`scratch/jp-tourism-deploy/site.zip`（30ファイル、187.8KB）を Netlify の `tabi-bousai-note` に Publish new version。`K-占い`（amazing-kleicha-8fe744）は未変更。
+
+## 公開後の更新（2026-12-23）
+
+- クイズの不具合修正：`quiz.js` の `answers` 配列が穴あき配列だったため、1問目に答えただけで結果カードと復習リスト（未回答が「undefined」表示）が出ていたのを、`new Array(QUESTIONS.length).fill(undefined)` にして全10問回答後に結果表示されるよう修正。
+- 公開URLでの実機確認：全12ページ・CSS・JS・OG画像 HTTP 200、YouTube 埋め込み（記事3本のiframe）表示、画像破損0、カテゴリフィルター・用語集フィルター・クイズ10問の即時判定と結果表示・ベストスコア保存を確認。スクリーンショット：`downloads/jp_tourism_blog_live.png`。
+
+- 一般読者向け文言調整（2026-12-23 再デプロイ）：学生・授業前提の表現を一般向けに変更（「学生が学べる」→「どなたでも気軽に学べる」、「ディスカッション課題」→「振り返りポイント」、「学習コース」→「4ステップガイド」、「学習済み」→「読了」、about の想定読者・オーバーツーリズム記事の「学生」表現を地域の人・観光に関心のある方へ）。機能・URL・sitemap・robots・og-image・quiz.js 修正・Amazonタグ（hejiuranai-22）は変更なし。
+
+## ローカル検証結果（2026-12-23）
+
+- 内部リンク・画像 383件、アンカー119件をチェック／破損 0（12ページ）
+- 外部URL 66件を確認。公式情報源・参照ページなど 39件は HTTP 200/206、Amazon検索リンク5件は `tag=hejiuranai-22` 付きURLを確認（curlではAmazonがbot対策で503のため、ブラウザでの表示確認は公開後に行えます）
+- 動作確認（Playwright / Chromium）：フィルター・検索・モバイルメニュー、学習コース進捗の保存／再読込、クイズ10問の即時判定・結果・リトライ、用語集20語の検索・絞り込み・ディープリンク、ホテル/ポケットチェックリストの保存、ディスカッション `<details>` 開閉。コンソールエラー 0
+- モバイル（390px幅）横スクロール：index / study / quiz / glossary / 記事 すべて 0px
+- スクリーンショット：`downloads/jp_tourism_blog_preview_desktop.png`（1440幅）、`downloads/jp_tourism_blog_preview_mobile.png`（390幅）
+- 生成スクリプト：`scratch/jp-blog-build/`（`build.py` で再生成可能、`run_qa.py` で自動検証）
