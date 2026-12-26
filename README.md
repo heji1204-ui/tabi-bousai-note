@@ -32,6 +32,14 @@
 3. **Google AdSense**：各ページ `<head>` のコメントに広告スクリプトの設置位置、本文中に非表示の `.ad-slot`（`index.html` と各記事）があります。審査通過後に `<ins class="adsbygoogle">` を入れ、親要素に `is-ready` クラスを付けると表示されます（空のグレー枠は出ません）。
 4. **Amazonアソシエイト**：`portable-disaster-kit.html` の5商品リンクは `https://www.amazon.co.jp/s?k=...&tag=hejiuranai-22`。PRバッジ・記事冒頭PR表記・フッター・プライバシーポリシーに所要の表記を入れています。
 
+## 公開後の更新（2026-12-26・金融サイバー攻撃と現金の備え 記事の追加／GitHub Pages）
+
+- 新規記事 `articles/bank-cyber-attacks-cash-prep.html`「ECBが「家に現金を」と異例の呼びかけ——欧米で金融・税務へのサイバー攻撃が連鎖、日本で今できる5つの備え」を追加（カテゴリ：日本社会・地域、カバー画像 `assets/img/cover-cyber-cash.svg`）。
+- 内容：聯合ニュースTV（2026-12-26、taZZOR9Mvfc）の報道を出発点に、ECBトゥオミネン監督委員インタビュー（Handelsblatt 12/21）、ベルギー連邦財務省（約60万人・うち約2.7万件に住所・口座番号）、ポルトガル国営CGD（12/20攻撃・サイトとアプリを一時停止）、仏クレディ・ミュチュエル・アルケア（11/4・約1億1,800万ユーロと報道）、ECB報告45→90件、英バーナム首相（12/15・G20後）、WSJ（12/17・デフコン1・ARTEX）、JPモルガンの更新失敗による送金遅延（11/16）を一次資料でクロスチェック。放送の要約のうち「ハンティントンのAIパッチ過程の電算障害」は一次資料と合わないため「確認できなかった点」として明記。金融庁の12/15レポート・11/6利用者向けお願い、楽天証券・岩井コスモ証券の被害、日本で今できる5つの備え（現金分散・紙のメモ・パスキーなど）、HejiTV 新作 iframe（ZNaFPAua1Ds）、`portable-disaster-kit.html#gear-picks`（PR）への内部リンク、振り返りポイント2問、出典36件。
+- `index.html`（新規カード・全11件・ヒーロー統計11本・HejiTV動画カード追加・動画セクション文言）、`about.html`（11記事）、`sitemap.xml`（新規URL追加・17 URL・home/about lastmod更新）を更新。
+- 検証：HTML 17ページ、内部リンク/画像 555件・アンカー 208件 BROKEN 0、禁止語（学生・授業・講義・ディスカッション・ゼミ・教員・大学）0件、個人情報スキャンは既存のポリシー文言のみ、Netlify URL 0件。
+- デプロイ：`tabi-bousai-note-gh` を `heji1204-ui/tabi-bousai-note` の `main` に push（GitHub Pages 自動ビルド）。
+
 ## 公開後の更新（2026-12-25・政府ガイド備蓄5つの穴 記事の追加と再デプロイ）
 
 - 新規記事 `articles/government-stockpile-5-tips.html`「非常食、買っただけで安心していませんか？政府ガイドに見る備蓄の5つの落とし穴と、わが家のチェックリスト」を追加（カテゴリ：防災グッズ・備え、カバー画像 `assets/img/cover-stockpile-5.svg`）。
