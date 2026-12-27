@@ -32,6 +32,14 @@
 3. **Google AdSense**：各ページ `<head>` のコメントに広告スクリプトの設置位置、本文中に非表示の `.ad-slot`（`index.html` と各記事）があります。審査通過後に `<ins class="adsbygoogle">` を入れ、親要素に `is-ready` クラスを付けると表示されます（空のグレー枠は出ません）。
 4. **Amazonアソシエイト**：`portable-disaster-kit.html` の5商品リンクは `https://www.amazon.co.jp/s?k=...&tag=hejiuranai-22`。PRバッジ・記事冒頭PR表記・フッター・プライバシーポリシーに所要の表記を入れています。
 
+## 公開後の更新（2026-12-27・UNDRR「Drop! Cover! Hold on!」論争 記事の追加／GitHub Pages）
+
+- 新規記事 `articles/drop-cover-hold-on-debate.html`「地震で「机の下」は間違い？——国連UNDRRの投稿で起きた「三角ゾーン」「すぐ外へ」論争と、日本と海外の建物の違い」を追加（カテゴリ：地震・自然災害、カバー画像 `assets/img/cover-drop-cover-debate.svg`）。
+- 内容：UNDRRのLinkedIn投稿（2026-12-24、`https://lnkd.in/p/gTV2HX_p`）とコメント欄の論争（公開画面で9件／表示19件）を出発点に、USGS FAQ「Triangle of Life」、Earthquake Country Alliance、Great ShakeOut、Snopes、気象庁、日本シェイクアウト提唱会議、首相官邸、政府広報オンライン、総務省消防庁、東京消防庁、東京都防災、林野庁（新耐震基準1981年・2000年木造基準・能登半島地震の2000年以降の木造倒壊率0.7%）、UR都市機構、横浜市でクロスチェック。ファクトチェック表（5主張）、三角ゾーンの4つの誤った前提、すぐ外へが危ない理由、日本と海外（非耐震建物）の状況別ガイド、一次資料で裏づけられなかった点、旅先で今できる3つの備え、HejiTV 新作 iframe（`BPJjMpbXgJ0`）、`portable-disaster-kit.html#gear-picks`（PR）、振り返りポイント2問、出典21件。
+- `index.html`（新規カード・全12件・ヒーロー統計12本・HejiTV動画カード追加・動画セクション文言）、`about.html`（12記事）、`sitemap.xml`（新規URL追加・18 URL・home/about lastmod更新）を更新。
+- 検証：HTML 18ページ、内部リンク/画像 594件・アンカー 229件 BROKEN 0、禁止語（学生・授業・講義・ディスカッション・ゼミ・教員・大学）0件、個人情報スキャンは既存のポリシー文言のみ、Netlify URL 0件。
+- デプロイ：`tabi-bousai-note-gh` を `heji1204-ui/tabi-bousai-note` の `main` に push（GitHub Pages 自動ビルド）。
+
 ## 公開後の更新（2026-12-26・金融サイバー攻撃と現金の備え 記事の追加／GitHub Pages）
 
 - 新規記事 `articles/bank-cyber-attacks-cash-prep.html`「ECBが「家に現金を」と異例の呼びかけ——欧米で金融・税務へのサイバー攻撃が連鎖、日本で今できる5つの備え」を追加（カテゴリ：日本社会・地域、カバー画像 `assets/img/cover-cyber-cash.svg`）。
