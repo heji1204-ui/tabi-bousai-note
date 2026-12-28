@@ -27,55 +27,53 @@
     <text x="156" y="64" text-anchor="middle" font-family="'M PLUS Rounded 1c','Noto Sans JP',Arial,sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">2027.1.29 施行</text>
     <text x="38" y="142" font-family="'M PLUS Rounded 1c','Noto Sans JP',Arial,sans-serif" font-weight="800" font-size="40" fill="#FFFFFF">入国カードに</text>
     <text x="36" y="196" font-family="'M PLUS Rounded 1c','Noto Sans JP',Arial,sans-serif" font-weight="800" font-size="52" fill="#FFCE3C">新質問</text>
-    <rect x="36" y="220" width="300" height="52" rx="12" fill="#2C4A76" stroke="#6F9AD8" stroke-width="2"/>
-    <text x="52" y="242" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="700" font-size="15" fill="#BFE0FF">あなたは、日本の法令を遵守する</text>
-    <text x="52" y="262" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="700" font-size="15" fill="#BFE0FF">意思はありますか？</text>
-    <text x="38" y="306" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="600" font-size="14" fill="#A9BEE0">官報 2026.12.28 公布 ／ 法務省令第56号</text>
+    <rect x="36" y="220" width="308" height="54" rx="12" fill="#2C4A76" stroke="#6F9AD8" stroke-width="2"/>
+    <text x="52" y="243" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="700" font-size="15" fill="#BFE0FF">あなたは、日本の法令を遵守する</text>
+    <text x="52" y="264" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="700" font-size="15" fill="#BFE0FF">意思はありますか？</text>
+    <text x="38" y="308" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="600" font-size="14" fill="#A9BEE0">官報 2026.12.28 公布 ／ 法務省令第56号</text>
   </g>
 
   <!-- right: entry card -->
-  <g transform="translate(384,30)">
-    <rect x="0" y="0" width="384" height="300" rx="16" fill="url(#entry-card)" stroke="#8FA9D2" stroke-width="3"/>
-    <rect x="0" y="0" width="384" height="40" rx="16" fill="#1B3158"/>
-    <rect x="0" y="24" width="384" height="16" fill="#1B3158"/>
-    <text x="18" y="27" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">外国人入国記録の質問欄</text>
-
-    <!-- rows 1-3 -->
-    <g font-family="'Noto Sans JP',Arial,sans-serif" font-size="13" font-weight="600" fill="#1C2A3E">
-      <rect x="14" y="54" width="356" height="50" rx="8" fill="#FFFFFF" stroke="#C6D1E2" stroke-width="2"/>
-      <text x="26" y="76">1. 退去強制歴・上陸拒否歴の有無</text>
-      <text x="238" y="90" fill="#28457A" font-size="15" font-weight="700">はい</text>
-      <text x="310" y="90" fill="#28457A" font-size="15" font-weight="700">いいえ</text>
-      <rect x="226" y="78" width="14" height="14" fill="none" stroke="#28457A" stroke-width="2"/>
-      <rect x="298" y="78" width="14" height="14" fill="none" stroke="#28457A" stroke-width="2"/>
-
-      <rect x="14" y="112" width="356" height="50" rx="8" fill="#FFFFFF" stroke="#C6D1E2" stroke-width="2"/>
-      <text x="26" y="134">2. 有罪判決の有無</text>
-      <text x="238" y="148" fill="#28457A" font-size="15" font-weight="700">はい</text>
-      <text x="310" y="148" fill="#28457A" font-size="15" font-weight="700">いいえ</text>
-      <rect x="226" y="136" width="14" height="14" fill="none" stroke="#28457A" stroke-width="2"/>
-      <rect x="298" y="136" width="14" height="14" fill="none" stroke="#28457A" stroke-width="2"/>
-
-      <rect x="14" y="170" width="356" height="50" rx="8" fill="#FFFFFF" stroke="#C6D1E2" stroke-width="2"/>
-      <text x="26" y="192">3. 規制薬物・銃砲・刀剣類・火薬類の所持</text>
-      <text x="238" y="206" fill="#28457A" font-size="15" font-weight="700">はい</text>
-      <text x="310" y="206" fill="#28457A" font-size="15" font-weight="700">いいえ</text>
-      <rect x="226" y="194" width="14" height="14" fill="none" stroke="#28457A" stroke-width="2"/>
-      <rect x="298" y="194" width="14" height="14" fill="none" stroke="#28457A" stroke-width="2"/>
+  <g transform="translate(382,26)">
+    <rect x="0" y="0" width="392" height="308" rx="16" fill="url(#entry-card)" stroke="#8FA9D2" stroke-width="3"/>
+    <rect x="0" y="0" width="392" height="42" rx="16" fill="#1B3158"/>
+    <rect x="0" y="26" width="392" height="16" fill="#1B3158"/>
+    <text x="18" y="28" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">外国人入国記録の質問欄</text>
+    <g transform="translate(356,21)">
+      <circle cx="0" cy="0" r="16" fill="#C84B31" stroke="#FF9A8A" stroke-width="3"/>
+      <text x="0" y="6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="19" fill="#FFFFFF">!</text>
     </g>
 
-    <!-- row 4 highlighted -->
-    <rect x="14" y="228" width="356" height="58" rx="8" fill="#FFECE8" stroke="#CC3E34" stroke-width="3"/>
-    <text x="26" y="250" font-family="'Noto Sans JP',Arial,sans-serif" font-size="13" font-weight="700" fill="#962C28">4. 日本の法令遵守の意思の有無</text>
-    <text x="230" y="269" font-family="'Noto Sans JP',Arial,sans-serif" font-size="19" font-weight="800" fill="#CC3E34">いいえ</text>
-    <text x="306" y="269" font-family="'Noto Sans JP',Arial,sans-serif" font-size="19" font-weight="800" fill="#16825A">はい</text>
-    <rect x="218" y="254" width="16" height="16" fill="#FFFFFF" stroke="#CC3E34" stroke-width="3"/>
-    <rect x="294" y="254" width="16" height="16" fill="#FFFFFF" stroke="#16825A" stroke-width="3"/>
+    <!-- rows 1-3: left=はい, right=いいえ -->
+    <g font-family="'Noto Sans JP',Arial,sans-serif" font-size="12.5" font-weight="600" fill="#1C2A3E">
+      <rect x="14" y="54" width="364" height="58" rx="8" fill="#FFFFFF" stroke="#C6D1E2" stroke-width="2"/>
+      <text x="24" y="76">1. 退去強制歴・上陸拒否歴</text>
+      <rect x="240" y="82" width="14" height="14" fill="none" stroke="#28457A" stroke-width="2"/>
+      <text x="260" y="95" fill="#28457A" font-size="15" font-weight="700">はい</text>
+      <rect x="308" y="82" width="14" height="14" fill="none" stroke="#28457A" stroke-width="2"/>
+      <text x="328" y="95" fill="#28457A" font-size="15" font-weight="700">いいえ</text>
 
-    <!-- warning badge -->
-    <g transform="translate(346,214)">
-      <circle cx="0" cy="0" r="22" fill="#C84B31" stroke="#FF9A8A" stroke-width="4"/>
-      <text x="0" y="8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="26" fill="#FFFFFF">!</text>
+      <rect x="14" y="118" width="364" height="58" rx="8" fill="#FFFFFF" stroke="#C6D1E2" stroke-width="2"/>
+      <text x="24" y="140">2. 有罪判決の有無</text>
+      <rect x="240" y="146" width="14" height="14" fill="none" stroke="#28457A" stroke-width="2"/>
+      <text x="260" y="159" fill="#28457A" font-size="15" font-weight="700">はい</text>
+      <rect x="308" y="146" width="14" height="14" fill="none" stroke="#28457A" stroke-width="2"/>
+      <text x="328" y="159" fill="#28457A" font-size="15" font-weight="700">いいえ</text>
+
+      <rect x="14" y="182" width="364" height="58" rx="8" fill="#FFFFFF" stroke="#C6D1E2" stroke-width="2"/>
+      <text x="24" y="204">3. 規制薬物・銃砲・刀剣類等の所持</text>
+      <rect x="240" y="210" width="14" height="14" fill="none" stroke="#28457A" stroke-width="2"/>
+      <text x="260" y="223" fill="#28457A" font-size="15" font-weight="700">はい</text>
+      <rect x="308" y="210" width="14" height="14" fill="none" stroke="#28457A" stroke-width="2"/>
+      <text x="328" y="223" fill="#28457A" font-size="15" font-weight="700">いいえ</text>
     </g>
+
+    <!-- row 4 highlighted: left=いいえ, right=はい -->
+    <rect x="14" y="246" width="364" height="54" rx="8" fill="#FFECE8" stroke="#CC3E34" stroke-width="3"/>
+    <text x="24" y="266" font-family="'Noto Sans JP',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#962C28">4. 日本の法令遵守の意思の有無</text>
+    <rect x="236" y="270" width="16" height="16" fill="#FFFFFF" stroke="#CC3E34" stroke-width="3"/>
+    <text x="258" y="285" font-family="'Noto Sans JP',Arial,sans-serif" font-size="18" font-weight="800" fill="#CC3E34">いいえ</text>
+    <rect x="312" y="270" width="16" height="16" fill="#FFFFFF" stroke="#16825A" stroke-width="3"/>
+    <text x="334" y="285" font-family="'Noto Sans JP',Arial,sans-serif" font-size="18" font-weight="800" fill="#16825A">はい</text>
   </g>
 </svg>
