@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="1週間分の備え（水・食料・ラジオ・現金）と非常用バッグを表すイラスト">
+  <defs>
+    <linearGradient id="aib-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10233A"/>
+      <stop offset="1" stop-color="#163A4C"/>
+    </linearGradient>
+    <linearGradient id="aib-bag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#33919F"/>
+      <stop offset="1" stop-color="#1E5E73"/>
+    </linearGradient>
+    <linearGradient id="aib-radio" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6C155"/>
+      <stop offset="1" stop-color="#D98E1F"/>
+    </linearGradient>
+    <linearGradient id="aib-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8FCBFA"/>
+      <stop offset="1" stop-color="#4E95D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="360" fill="url(#aib-bg)"/>
+
+  <!-- soft light -->
+  <circle cx="716" cy="60" r="124" fill="#5E8FD8" opacity=".13"/>
+  <circle cx="86" cy="322" r="132" fill="#3FA37A" opacity=".10"/>
+
+  <!-- dotted grid -->
+  <g fill="#5C84B8" opacity=".38">
+    <circle cx="40" cy="40" r="1.8"/><circle cx="120" cy="40" r="1.8"/><circle cx="200" cy="40" r="1.8"/><circle cx="280" cy="40" r="1.8"/><circle cx="360" cy="40" r="1.8"/><circle cx="440" cy="40" r="1.8"/><circle cx="520" cy="40" r="1.8"/><circle cx="600" cy="40" r="1.8"/><circle cx="680" cy="40" r="1.8"/><circle cx="760" cy="40" r="1.8"/>
+    <circle cx="40" cy="320" r="1.8"/><circle cx="120" cy="320" r="1.8"/><circle cx="200" cy="320" r="1.8"/><circle cx="280" cy="320" r="1.8"/><circle cx="360" cy="320" r="1.8"/><circle cx="440" cy="320" r="1.8"/><circle cx="520" cy="320" r="1.8"/><circle cx="600" cy="320" r="1.8"/><circle cx="680" cy="320" r="1.8"/><circle cx="760" cy="320" r="1.8"/>
+  </g>
+
+  <!-- left: headline -->
+  <g>
+    <rect x="36" y="30" width="270" height="40" rx="20" fill="#CE8E10"/>
+    <text x="171" y="57" text-anchor="middle" font-family="'M PLUS Rounded 1c','Noto Sans JP',Arial,sans-serif" font-weight="800" font-size="18" fill="#FFFFFF">AI時代の「救命ボート」</text>
+    <text x="36" y="128" font-family="'M PLUS Rounded 1c','Noto Sans JP',Arial,sans-serif" font-weight="800" font-size="46" fill="#FFFFFF">1週間分の</text>
+    <text x="34" y="196" font-family="'M PLUS Rounded 1c','Noto Sans JP',Arial,sans-serif" font-weight="800" font-size="66" fill="#FFCE3C">備え</text>
+    <rect x="36" y="218" width="304" height="46" rx="12" fill="#24405F" stroke="#6F9AD8" stroke-width="2"/>
+    <text x="188" y="247" text-anchor="middle" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="700" font-size="17" fill="#BFE0FF">水 ・ 食料 ・ ラジオ ・ 現金</text>
+    <text x="36" y="292" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="700" font-size="14" fill="#A9BEE0">英・スウェーデン・日本の公式ガイドを確認</text>
+    <text x="36" y="314" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="600" font-size="13" fill="#8BA6CC">2027〜2028 は個人のシナリオ ／ 一次資料で確認</text>
+  </g>
+
+  <!-- emergency backpack -->
+  <g transform="translate(424,52)">
+    <path d="M55 26 q20 -22 40 0" fill="none" stroke="#7FD8C8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M12 70 q-20 42 -8 118" fill="none" stroke="#1B5266" stroke-width="10" stroke-linecap="round"/>
+    <path d="M138 70 q20 42 8 118" fill="none" stroke="#1B5266" stroke-width="10" stroke-linecap="round"/>
+    <rect x="0" y="38" width="150" height="182" rx="28" fill="url(#aib-bag)" stroke="#7FD8C8" stroke-width="3"/>
+    <rect x="-4" y="34" width="158" height="66" rx="24" fill="#3E97A8" stroke="#8FE0D6" stroke-width="2"/>
+    <rect x="65" y="86" width="20" height="24" rx="4" fill="#FFD37A" stroke="#FFE9B0" stroke-width="2"/>
+    <rect x="30" y="120" width="90" height="78" rx="14" fill="#24697C" stroke="#6FC9C0" stroke-width="2"/>
+    <line x1="40" y1="136" x2="110" y2="136" stroke="#9BE4DA" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="75" y="174" text-anchor="middle" font-family="'M PLUS Rounded 1c','Noto Sans JP',Arial,sans-serif" font-weight="800" font-size="15" fill="#BFEFE8">1 WEEK</text>
+  </g>
+
+  <!-- radio -->
+  <g transform="translate(588,178)">
+    <line x1="96" y1="6" x2="124" y2="-44" stroke="#FFE08A" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="124" cy="-44" r="3.5" fill="#FFE08A"/>
+    <path d="M131 -52 q11 -8 22 0" fill="none" stroke="#FFCE3C" stroke-width="3" stroke-linecap="round"/>
+    <path d="M127 -62 q18 -15 36 0" fill="none" stroke="#FFCE3C" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+    <rect x="0" y="0" width="126" height="84" rx="14" fill="url(#aib-radio)" stroke="#FFE9B0" stroke-width="3"/>
+    <circle cx="34" cy="44" r="22" fill="#7A4A0A" opacity=".62"/>
+    <circle cx="34" cy="44" r="13" fill="#B9791A" opacity=".8"/>
+    <rect x="66" y="12" width="48" height="20" rx="4" fill="#2A1A05" opacity=".72"/>
+    <text x="90" y="27" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="12" fill="#FFCE3C">FM / AM</text>
+    <circle cx="100" cy="56" r="11" fill="#FFE08A" stroke="#7A4A0A" stroke-width="2"/>
+    <line x1="100" y1="56" x2="106" y2="48" stroke="#7A4A0A" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- water bottle -->
+  <g transform="translate(732,104)">
+    <rect x="11" y="0" width="18" height="10" rx="3" fill="#BFE6FF"/>
+    <rect x="10" y="10" width="20" height="8" fill="#7FB6E8"/>
+    <rect x="0" y="18" width="40" height="96" rx="14" fill="url(#aib-water)" stroke="#BFE6FF" stroke-width="2"/>
+    <rect x="4" y="50" width="32" height="26" rx="4" fill="#EAF6FF" opacity=".9"/>
+    <text x="20" y="69" text-anchor="middle" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="800" font-size="15" fill="#1B4B7A">水</text>
+  </g>
+
+  <!-- cash -->
+  <g transform="translate(586,282)">
+    <g transform="rotate(-6 58 23)">
+      <rect x="0" y="0" width="116" height="46" rx="8" fill="#E8F7E4" stroke="#9FDA95" stroke-width="2"/>
+      <circle cx="58" cy="23" r="14" fill="#F4FCF0" stroke="#2E7D4F" stroke-width="1.5"/>
+      <text x="58" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="18" fill="#2E7D4F">¥</text>
+    </g>
+    <g transform="translate(14,10) rotate(4 58 23)">
+      <rect x="0" y="0" width="116" height="46" rx="8" fill="#D4F0CC" stroke="#9FDA95" stroke-width="2" opacity=".95"/>
+      <circle cx="58" cy="23" r="14" fill="#F4FCF0" stroke="#2E7D4F" stroke-width="1.5" opacity=".9"/>
+      <text x="58" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="18" fill="#2E7D4F" opacity=".9">¥</text>
+    </g>
+  </g>
+</svg>

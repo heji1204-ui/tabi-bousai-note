@@ -32,6 +32,14 @@
 3. **Google AdSense**：各ページ `<head>` のコメントに広告スクリプトの設置位置、本文中に非表示の `.ad-slot`（`index.html` と各記事）があります。審査通過後に `<ins class="adsbygoogle">` を入れ、親要素に `is-ready` クラスを付けると表示されます（空のグレー枠は出ません）。
 4. **Amazonアソシエイト**：`portable-disaster-kit.html` の5商品リンクは `https://www.amazon.co.jp/s?k=...&tag=hejiuranai-22`。PRバッジ・記事冒頭PR表記・フッター・プライバシーポリシーに所要の表記を入れています。
 
+## 公開後の更新（2026-12-30・AI時代の「1週間分の備え」記事の追加／GitHub Pages）
+
+- 新規記事 `articles/ai-infra-blackout-home-backup.html`「2027〜2028年に大規模インフラ障害？AI時代の「1週間分の備え」——英・スウェーデン・日本が公式に勧める非常用持ち出しバッグ・ラジオ・現金を一次資料で確認」を追加（カテゴリ：防災グッズ・備え、カバー画像 `assets/img/cover-ai-infra-backup.svg`）。
+- 内容：韓国YouTube「책과삶」のキム・デシク（김대식）KAIST教授インタビュー（2026-12-29、`2j45z0yncC8`）の「非常食・水・ラジオ・現金」部分（8分15秒〜）を出発点に、英国「Be Ready」（内閣府・2026-10-22、旧「Prepare」）、スウェーデン民事防衛庁（MCF・旧MSB）の「Om krisen eller kriget kommer」（2024-11、約500万部）とリクスバンク（成人1人約1,000クローナ）、日本の首相官邸（令和8年10月更新）・政府広報オンライン・東京消防庁・東京都防災・台東区・総務省・総務省消防庁の一次資料でクロスチェック。「2027〜2028年」は政府・国際機関の予測ではなく個人のシナリオであることを明記。1人1週間の水21L・食料21食（4人で84L・84食）、韓国のエネルギー輸入依存度93.4%（2024年、KEEI）と日本の自給率16.4%（2024年度、資源エネルギー庁）・IEA「Energy and AI」（データセンター415→945TWh）、シリコンバレー3氏の事実確認（ティール氏のNZ国籍2011年・ワナカ193ha・専用機は未確認、ザッカーバーグ氏のコウラウ・ランチ約465㎡地下シェルター・100人以上収容推定・「1年分」は未確認、アルトマン氏の2016年ニューヨーカー発言と2026年12月のナパ施設報道・「サブマシンガン数十丁」は本人が否定）、ファクトチェック表8項目、未確認点8項目、`portable-disaster-kit.html#gear-picks`（PR）への内部リンク、振り返りポイント2問、出典37件。
+- `index.html`（新規カード・全14件・ヒーロー統計14本）、`about.html`（14記事）、`sitemap.xml`（新規URL追加・20 URL・home/about lastmod更新）を更新。
+- 検証：HTML 20ページ、内部リンク/画像 831件・アンカー 277件 BROKEN 0、禁止語（学生・授業・講義・ディスカッション・ゼミ・教員・大学）0件、Netlify URL 0件。
+- デプロイ：`tabi-bousai-note-gh` を `heji1204-ui/tabi-bousai-note` の `main` に push（GitHub Pages 自動ビルド）。
+
 ## 公開後の更新（2026-12-27・UNDRR「Drop! Cover! Hold on!」論争 記事の追加／GitHub Pages）
 
 - 新規記事 `articles/drop-cover-hold-on-debate.html`「地震で「机の下」は間違い？——国連UNDRRの投稿で起きた「三角ゾーン」「すぐ外へ」論争と、日本と海外の建物の違い」を追加（カテゴリ：地震・自然災害、カバー画像 `assets/img/cover-drop-cover-debate.svg`）。
