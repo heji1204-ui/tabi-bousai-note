@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="2027年の地政学リスクと家庭の備え（ホルムズ海峡の石油約20%、原油中東依存95.9%、欧州4か国の家庭備蓄）を表すイラスト">
+  <defs>
+    <linearGradient id="gp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1F38"/>
+      <stop offset="1" stop-color="#14384A"/>
+    </linearGradient>
+    <linearGradient id="gp-globe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2E6BA8"/>
+      <stop offset="1" stop-color="#163E63"/>
+    </linearGradient>
+    <linearGradient id="gp-amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6C155"/>
+      <stop offset="1" stop-color="#D98E1F"/>
+    </linearGradient>
+    <clipPath id="gp-clip">
+      <circle cx="628" cy="136" r="96"/>
+    </clipPath>
+  </defs>
+  <rect width="800" height="360" fill="url(#gp-bg)"/>
+
+  <!-- soft light -->
+  <circle cx="716" cy="56" r="124" fill="#5E8FD8" opacity=".13"/>
+  <circle cx="84" cy="322" r="132" fill="#3FA37A" opacity=".10"/>
+
+  <!-- dotted grid -->
+  <g fill="#5C84B8" opacity=".36">
+    <circle cx="40" cy="40" r="1.8"/><circle cx="120" cy="40" r="1.8"/><circle cx="200" cy="40" r="1.8"/><circle cx="280" cy="40" r="1.8"/><circle cx="360" cy="40" r="1.8"/><circle cx="440" cy="40" r="1.8"/><circle cx="520" cy="40" r="1.8"/><circle cx="600" cy="40" r="1.8"/><circle cx="680" cy="40" r="1.8"/><circle cx="760" cy="40" r="1.8"/>
+    <circle cx="40" cy="320" r="1.8"/><circle cx="120" cy="320" r="1.8"/><circle cx="200" cy="320" r="1.8"/><circle cx="280" cy="320" r="1.8"/><circle cx="360" cy="320" r="1.8"/><circle cx="440" cy="320" r="1.8"/><circle cx="520" cy="320" r="1.8"/><circle cx="600" cy="320" r="1.8"/><circle cx="680" cy="320" r="1.8"/><circle cx="760" cy="320" r="1.8"/>
+  </g>
+
+  <!-- left: headline -->
+  <g>
+    <rect x="36" y="26" width="300" height="40" rx="20" fill="#CE8E10"/>
+    <text x="186" y="53" text-anchor="middle" font-family="'M PLUS Rounded 1c','Noto Sans JP',Arial,sans-serif" font-weight="800" font-size="17" fill="#FFFFFF">2027 地政学リスクと家庭の備え</text>
+    <text x="36" y="108" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="700" font-size="27" fill="#BFE0FF">2027年、世界は</text>
+    <text x="34" y="170" font-family="'M PLUS Rounded 1c','Noto Sans JP',Arial,sans-serif" font-weight="800" font-size="47" fill="#FFCE3C">「戦争への備え」</text>
+    <text x="36" y="217" font-family="'M PLUS Rounded 1c','Noto Sans JP',Arial,sans-serif" font-weight="800" font-size="36" fill="#FFFFFF">時代に入った？</text>
+    <rect x="36" y="236" width="356" height="44" rx="12" fill="#24405F" stroke="#6F9AD8" stroke-width="2"/>
+    <text x="214" y="264" text-anchor="middle" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="700" font-size="17" fill="#BFE0FF">ホルムズ海峡 約20% ｜ 中東依存 95.9%</text>
+    <text x="36" y="305" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="700" font-size="14" fill="#A9BEE0">石油備蓄254日分（2025年12月末）</text>
+    <text x="36" y="327" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="600" font-size="13" fill="#8BA6CC">欧州4か国の家庭備蓄ガイドを一次資料で確認</text>
+  </g>
+
+  <!-- globe -->
+  <g>
+    <circle cx="628" cy="136" r="104" fill="#0C2A45" opacity=".7"/>
+    <circle cx="628" cy="136" r="96" fill="url(#gp-globe)" stroke="#7FB6E8" stroke-width="2.5"/>
+    <g clip-path="url(#gp-clip)">
+      <!-- stylised landmasses -->
+      <path d="M560 72 q30 -14 66 -8 q40 6 62 26 q-6 18 -34 22 q-34 5 -58 -6 q-28 -12 -36 -34z" fill="#2F7D6E" opacity=".75"/>
+      <path d="M690 108 q30 4 40 24 q8 18 -6 32 q-22 10 -40 -8 q-14 -20 6 -48z" fill="#2F7D6E" opacity=".75"/>
+      <path d="M552 158 q26 -8 54 2 q32 10 30 38 q-2 28 -36 32 q-38 4 -56 -24 q-12 -26 8 -48z" fill="#2F7D6E" opacity=".62"/>
+      <path d="M642 196 q24 -6 40 10 q14 18 -4 28 q-26 8 -44 -12 q-10 -18 8 -26z" fill="#2F7D6E" opacity=".62"/>
+      <!-- latitude/longitude -->
+      <g fill="none" stroke="#9FD0FA" stroke-width="1.2" opacity=".28">
+        <ellipse cx="628" cy="136" rx="96" ry="34"/>
+        <ellipse cx="628" cy="136" rx="96" ry="68"/>
+        <ellipse cx="628" cy="136" rx="34" ry="96"/>
+        <ellipse cx="628" cy="136" rx="68" ry="96"/>
+        <line x1="532" y1="136" x2="724" y2="136"/>
+        <line x1="628" y1="40" x2="628" y2="232"/>
+      </g>
+      <!-- glowing highlight near Hormuz -->
+      <circle cx="676" cy="166" r="28" fill="#FF7A45" opacity=".18"/>
+      <circle cx="676" cy="166" r="16" fill="#FF7A45" opacity=".24"/>
+    </g>
+    <!-- chokepoint dot -->
+    <circle cx="676" cy="166" r="9" fill="none" stroke="#FFD37A" stroke-width="2" opacity=".8"/>
+    <circle cx="676" cy="166" r="5.5" fill="#FF6B35" stroke="#FFE9B0" stroke-width="2"/>
+    <line x1="680" y1="172" x2="712" y2="205" stroke="#FFD37A" stroke-width="1.6"/>
+    <text x="714" y="217" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="800" font-size="13" fill="#FFCE3C">ホルムズ</text>
+    <!-- tanker route -->
+    <path d="M714 236 Q700 204 682 176" fill="none" stroke="#FFCE3C" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
+    <g transform="translate(650,206) rotate(-36) scale(.8)">
+      <rect x="0" y="0" width="34" height="12" rx="3" fill="#FFCE3C"/>
+      <rect x="4" y="-6" width="12" height="7" rx="1.5" fill="#FFE9B0"/>
+      <rect x="19" y="-5" width="10" height="6" rx="1.5" fill="#E6A72B"/>
+      <path d="M-4 12 L38 12 L33 18 L1 18 Z" fill="#1B3A57"/>
+    </g>
+  </g>
+
+  <!-- label under globe -->
+  <rect x="470" y="240" width="306" height="30" rx="8" fill="#15324B" stroke="#4D7DB4" stroke-width="1.5"/>
+  <text x="623" y="260" text-anchor="middle" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="700" font-size="13.5" fill="#BFE0FF">ホルムズ海峡を石油の約20%が通過（EIA）</text>
+
+  <!-- 4 country pills -->
+  <g font-family="'Noto Sans JP',Arial,sans-serif" font-weight="800" font-size="14" text-anchor="middle">
+    <rect x="470" y="282" width="72" height="36" rx="10" fill="#1F5D6B" stroke="#6FC9C0" stroke-width="1.5"/>
+    <text x="506" y="305" fill="#D7F5EF">FIN 72h</text>
+    <rect x="548" y="282" width="72" height="36" rx="10" fill="#1F5D6B" stroke="#6FC9C0" stroke-width="1.5"/>
+    <text x="584" y="305" fill="#D7F5EF">DE 10日</text>
+    <rect x="626" y="282" width="72" height="36" rx="10" fill="#1F5D6B" stroke="#6FC9C0" stroke-width="1.5"/>
+    <text x="662" y="305" fill="#D7F5EF">SE 1週</text>
+    <rect x="704" y="282" width="72" height="36" rx="10" fill="#1F5D6B" stroke="#6FC9C0" stroke-width="1.5"/>
+    <text x="740" y="305" fill="#D7F5EF">UK 3日</text>
+  </g>
+  <text x="623" y="340" text-anchor="middle" font-family="'Noto Sans JP',Arial,sans-serif" font-weight="600" font-size="12" fill="#8BA6CC">欧州4か国の公式家庭備蓄ガイド（想定期間）</text>
+</svg>
